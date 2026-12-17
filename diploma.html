@@ -1,0 +1,385 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دیپلم رسمی | مجتمع فنی راهیان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'on-accent': '#2A2A2A',
+        'sky-accent': '#0284C7',
+        'on-sky-accent': '#131313',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#002452',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B3A6B',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#555E74',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6E0FA',
+        'light-on-secondary-container': '#111B2E',
+        'light-tertiary': '#3C1E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5B3000',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FE',
+        'light-on-background': '#1A1B1F',
+        'light-surface': '#FAF9FE',
+        'light-surface-dim': '#DAD9DE',
+        'light-surface-bright': '#FAF9FE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F8',
+        'light-surface-container': '#EEEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E3E2E7',
+        'light-on-surface': '#1A1B1F',
+        'light-surface-variant': '#E0E2ED',
+        'light-on-surface-variant': '#44474F',
+        'light-outline': '#747780',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F1F0F5',
+        'light-inverse-primary': '#ACC7FF',
+        'dark-primary': '#ACC7FF',
+        'dark-on-primary': '#0D2F60',
+        'dark-primary-container': '#1B3A6B',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#BCC6E0',
+        'dark-on-secondary': '#273044',
+        'dark-secondary-container': '#3D475C',
+        'dark-on-secondary-container': '#D8E2FC',
+        'dark-tertiary': '#FCB87D',
+        'dark-on-tertiary': '#4C2700',
+        'dark-tertiary-container': '#5B3000',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E3E2E7',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1F',
+        'dark-surface-container': '#1E1F23',
+        'dark-surface-container-high': '#292A2E',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E7',
+        'dark-surface-variant': '#44474F',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44474F',
+        'dark-inverse-surface': '#E3E2E7',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#425E91',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Institutional Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-md">تحت نظارت سازمان آموزش فنی و حرفه‌ای کشور</span>
+          </span>
+          <span class="text-light-on-primary-container font-label text-label-md">|</span>
+          <span class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">خانی‌آباد نو، خیابان لطیفی، ساختمان پزشکان میلاد، پلاک ۸۳</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg tabular-nums">
+          <a href="tel:02155541606" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-primary hover:underline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span>021-55541606</span>
+          </a>
+          <a href="tel:09126956511" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-primary hover:underline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">smartphone</span>
+            <span>09126956511</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Main Header & Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUCEAzNsn3VW7oVtFwjCbp8oaqLP-64l7frCehx_XQwJvJsG0Hp9pKoQ8qZiWAZlc5LN5JjlHF4hmJlWm9xKPEe8ogpRQGK_lqEIY39FXiXFr1uFeUTU12d5VtfRK5uQxqpTp2kH1nF0Vt499SewAXlmr0Lpf2FWoo7KSjwF8MLZKfkk6YVp3FVyHWG89FE4KBNsRhBXiNS2VjtjfZ6dBJqNHnm20ibZpGVbm5MfazEyBV0vBQmBf7gxLT" alt="لوگوی مجتمع فنی راهیان" class="w-12 h-12 rounded-md object-contain shrink-0">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">مجتمع فنی راهیان</span>
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">آموزشگاه فنی و حرفه‌ای آزاد</span>
+          </div>
+        </a>
+
+        <nav aria-label="منوی اصلی" class="flex items-center gap-gutter-md flex-wrap">
+          <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">صفحه اصلی</a>
+          <a href="index.html#institute" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">مجتمع فنی راهیان</a>
+          <a href="diploma.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-gutter-xs" data-design-text-token="label-lg">دیپلم رسمی</a>
+          <a href="courses.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">کلاس‌ها</a>
+          <a href="exam.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">آزمون آنلاین</a>
+          <a href="portfolio.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">نمونه کار طراحی سایت</a>
+          <a href="contact.html#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">درباره ما</a>
+          <a href="contact.html#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">تماس با ما</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="exam.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>
+            <span data-design-text-token="label-lg">آزمون آنلاین</span>
+          </a>
+          <a href="contact.html#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg">ثبت‌نام دوره</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-section pb-section">
+
+      <!-- Page Banner -->
+      <section class="bg-light-primary text-light-on-primary py-section">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-8 flex flex-col gap-gutter-md items-start">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">history_edu</span>
+              <span data-design-text-token="label-md">معتبرترین مسیر اخذ دیپلم رسمی آموزش و پرورش</span>
+            </span>
+            <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">اخذ دیپلم رسمی کاردانش در کوتاه‌ترین زمان</h1>
+            <p class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">اگر به هر دلیلی موفق به تکمیل دوره متوسطه نشده‌اید یا قصد دریافت دیپلم مجدد برای ورود به دانشگاه، استخدام یا مهاجرت دارید، مجتمع فنی راهیان مسیر قانونی و سریع تطبیق واحدهای مهارتی را برای شما فراهم کرده است.</p>
+          </div>
+          <div class="col-span-4 p-gutter-lg rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-on-primary-container/30 shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">مزایای دیپلم رسمی راهیان</h2>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-success" aria-hidden="true">check_circle</span>
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">صدور دیپلم رسمی از آموزش و پرورش</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-success" aria-hidden="true">check_circle</span>
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">امکان شرکت در کنکور و دانشگاه</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-success" aria-hidden="true">check_circle</span>
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">تطبیق واحدهای عمومی گذرانده‌شده</span>
+              </div>
+            </div>
+            <a href="diploma.html#diploma-form" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-accent text-on-accent font-label text-label-lg hover:opacity-90">مشاوره رایگان دیپلم</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Step Roadmap -->
+      <section class="max-w-7xl mx-auto px-page-margin w-full flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">مراحل دریافت دیپلم رسمی کاردانش</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">فرآیند شفاف از مشاوره اولیه تا دریافت مدرک رسمی</p>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-light-secondary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">assignment</span>
+            </div>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">گام اول: بررسی پرونده و انتخاب رشته</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">کارنامه و واحدهای عمومی قبلی شما بررسی شده و بهترین رشته مهارتی متناسب با هدف تحصیلی یا شغلی انتخاب می‌شود.</p>
+          </article>
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-light-secondary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">laptop_mac</span>
+            </div>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">گام دوم: گذراندن مهارت در راهیان</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">در کارگاه‌های عملی مجتمع فنی راهیان آموزش می‌بینید و پس از قبولی در آزمون، گواهینامه فنی و حرفه‌ای دریافت می‌کنید.</p>
+          </article>
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-light-secondary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">workspace_premium</span>
+            </div>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">گام سوم: تطبیق واحد و صدور دیپلم</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">نمرات مهارتی شما به آموزش و پرورش ارائه شده و پس از تکمیل واحدهای عمومی باقی‌مانده، دیپلم رسمی صادر می‌گردد.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Eligible Diploma Fields + Documents -->
+      <section class="max-w-7xl mx-auto px-page-margin w-full grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-7 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">رشته‌های پرطرفدار دیپلم رسمی</h2>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">دیپلم تصویرسازی و کامپیوتر</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">شامل مهارت‌های ICDL، فتوشاپ و طراحی وب</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">دیپلم حسابداری مالی</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">شامل حسابداری مقدماتی، تکمیلی و نرم‌افزار مالی</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">دیپلم امور اداری</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">مکاتبات اداری، بایگانی و نرم‌افزارهای دفتری</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">دیپلم گردشگری</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">مدیریت تور، خدمات مسافرتی و راهنمای گردشگری</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="diploma-form" class="col-span-5 p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">استعلام شرایط و ثبت‌نام دیپلم</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">مشخصات خود را وارد کنید تا تعداد واحدهای باقی‌مانده شما بررسی شود.</p>
+          <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-primary">مدارک مورد نیاز پرونده:</span>
+            <span class="font-body text-body-md text-light-on-surface-variant">• کپی شناسنامه و کارت ملی • کارنامه آخرین مقطع تحصیلی</span>
+          </div>
+          <form id="diploma-consult-form" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface">نام و نام خانوادگی</span>
+              <input type="text" required placeholder="نام کامل" class="w-full px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface">شماره تماس</span>
+              <input type="tel" required placeholder="09120000000" inputmode="numeric" class="w-full px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md">
+            </label>
+            <button type="submit" class="w-full py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">ارسال درخواست مشاوره</button>
+            <p id="diploma-success" hidden class="font-body text-body-md text-success" role="status">درخواست مشاوره دیپلم ثبت شد. کارشناس تطبیق واحد با شما تماس می‌گیرد.</p>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Institutional Footer -->
+    <footer class="bg-light-primary text-light-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-11 h-11 rounded-lg bg-light-surface-container-lowest p-1 flex items-center justify-center shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUCEAzNsn3VW7oVtFwjCbp8oaqLP-64l7frCehx_XQwJvJsG0Hp9pKoQ8qZiWAZlc5LN5JjlHF4hmJlWm9xKPEe8ogpRQGK_lqEIY39FXiXFr1uFeUTU12d5VtfRK5uQxqpTp2kH1nF0Vt499SewAXlmr0Lpf2FWoo7KSjwF8MLZKfkk6YVp3FVyHWG89FE4KBNsRhBXiNS2VjtjfZ6dBJqNHnm20ibZpGVbm5MfazEyBV0vBQmBf7gxLT" alt="لوگوی مجتمع فنی راهیان" class="w-full h-full object-contain">
+            </div>
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">مجتمع فنی راهیان</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">آموزشگاه فنی و حرفه‌ای آزاد تحت نظارت سازمان آموزش فنی و حرفه‌ای کشور. برگزارکننده دوره‌های مهارتی و دیپلم رسمی کاردانش.</p>
+        </div>
+        <div class="col-span-4 flex flex-col gap-gutter-sm">
+          <h4 class="font-title text-title-md" data-design-text-token="title-md">صفحات سایت</h4>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <a href="index.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">صفحه اصلی</a>
+            <a href="index.html#institute" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">مجتمع فنی راهیان</a>
+            <a href="diploma.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">دیپلم رسمی</a>
+            <a href="courses.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">کلاس‌ها</a>
+            <a href="exam.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">آزمون آنلاین</a>
+            <a href="portfolio.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">نمونه کار طراحی سایت</a>
+            <a href="contact.html#about" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">درباره ما</a>
+            <a href="contact.html#contact" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">تماس با ما</a>
+          </div>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h4 class="font-title text-title-md" data-design-text-token="title-md">نشانی و تلفن</h4>
+          <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">تهران، خانی‌آباد نو، خیابان لطیفی، ساختمان پزشکان میلاد، پلاک ۸۳</p>
+          <span class="font-mono text-mono-md text-light-on-primary tabular-nums">021-55541606 | 021-55010788</span>
+          <span class="font-mono text-mono-md text-light-on-primary tabular-nums">09126956511</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('diploma-consult-form');
+      var success = document.getElementById('diploma-success');
+      if (form && success) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          success.hidden = false;
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+<script>
+(function(){document.querySelectorAll('a[href^="http"]').forEach(function(a){a.setAttribute('rel',a.getAttribute('target')==='_blank'?'noopener noreferrer':(a.getAttribute('rel')||''));});})();
+</script>
+</body></html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کلاس‌ها و دوره‌ها | مجتمع فنی راهیان (موبایل)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'on-accent': '#2A2A2A',
+        'sky-accent': '#0284C7',
+        'on-sky-accent': '#131313',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#002452',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B3A6B',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#555E74',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6E0FA',
+        'light-on-secondary-container': '#111B2E',
+        'light-tertiary': '#3C1E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5B3000',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FE',
+        'light-on-background': '#1A1B1F',
+        'light-surface': '#FAF9FE',
+        'light-surface-dim': '#DAD9DE',
+        'light-surface-bright': '#FAF9FE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F8',
+        'light-surface-container': '#EEEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E3E2E7',
+        'light-on-surface': '#1A1B1F',
+        'light-surface-variant': '#E0E2ED',
+        'light-on-surface-variant': '#44474F',
+        'light-outline': '#747780',
+        'light-outline-variant': '#C4C6D0',
+        'light-inverse-surface': '#2F3034',
+        'light-inverse-on-surface': '#F1F0F5',
+        'light-inverse-primary': '#ACC7FF',
+        'dark-primary': '#ACC7FF',
+        'dark-on-primary': '#0D2F60',
+        'dark-primary-container': '#1B3A6B',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#BCC6E0',
+        'dark-on-secondary': '#273044',
+        'dark-secondary-container': '#3D475C',
+        'dark-on-secondary-container': '#D8E2FC',
+        'dark-tertiary': '#FCB87D',
+        'dark-on-tertiary': '#4C2700',
+        'dark-tertiary-container': '#5B3000',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E3E2E7',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1F',
+        'dark-surface-container': '#1E1F23',
+        'dark-surface-container-high': '#292A2E',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E7',
+        'dark-surface-variant': '#44474F',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44474F',
+        'dark-inverse-surface': '#E3E2E7',
+        'dark-inverse-on-surface': '#2F3034',
+        'dark-inverse-primary': '#425E91',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-sm">
+      <span class="font-label text-label-md" data-design-text-token="label-md">مجوز رسمی فنی و حرفه‌ای</span>
+      <a href="tel:02155541606" class="font-mono text-mono-md text-light-on-primary tabular-nums">021-55541606</a>
+    </div>
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm px-gutter-md py-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <a href="../index.html" class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUCEAzNsn3VW7oVtFwjCbp8oaqLP-64l7frCehx_XQwJvJsG0Hp9pKoQ8qZiWAZlc5LN5JjlHF4hmJlWm9xKPEe8ogpRQGK_lqEIY39FXiXFr1uFeUTU12d5VtfRK5uQxqpTp2kH1nF0Vt499SewAXlmr0Lpf2FWoo7KSjwF8MLZKfkk6YVp3FVyHWG89FE4KBNsRhBXiNS2VjtjfZ6dBJqNHnm20ibZpGVbm5MfazEyBV0vBQmBf7gxLT" alt="لوگوی مجتمع فنی راهیان" class="w-10 h-10 rounded-md object-contain shrink-0">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">مجتمع فنی راهیان</span>
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">دیپلم رسمی و دوره‌های مهارتی</span>
+          </div>
+        </a>
+        <div class="flex items-center gap-gutter-xs">
+          <a href="../exam.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-accent text-on-accent font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>
+            <span data-design-text-token="label-md">آزمون آنلاین</span>
+          </a>
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="منوی سایت" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="منوی موبایل" class="pt-gutter-md pb-gutter-sm border-t border-light-outline-variant mt-gutter-sm grid grid-cols-2 gap-gutter-sm">
+        <a href="../index.html" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md">صفحه اصلی</a>
+        <a href="../index.html#institute" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md">مجتمع فنی راهیان</a>
+        <a href="../diploma.html" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md">دیپلم رسمی</a>
+        <a href="../courses.html" class="p-gutter-sm rounded bg-light-secondary-container text-light-primary font-label text-label-md">کلاس‌ها</a>
+        <a href="../exam.html" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md">آزمون آنلاین</a>
+        <a href="../portfolio.html" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md">نمونه کار طراحی سایت</a>
+        <a href="../contact.html#about" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md">درباره ما</a>
+        <a href="../contact.html#contact" class="p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md">تماس با ما</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-lg pb-gutter-xl">
+      <section class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-lg flex flex-col gap-gutter-sm">
+        <span class="self-start px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-md">ترم زمستان ۱۴۰۵</span>
+        <h1 class="font-display text-display-lg-mobile text-light-on-primary" data-design-text-token="display-lg-mobile">کلاس‌ها و دوره‌های مهارتی</h1>
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">دوره‌های حضوری و عملی در ۶ دپارتمان تخصصی با مدرک معتبر</p>
+        <div class="flex items-center gap-gutter-xs flex-wrap pt-gutter-xs" id="m-course-filters">
+          <button type="button" data-filter="all" class="m-filter-btn px-gutter-sm py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-md">همه</button>
+          <button type="button" data-filter="computer" class="m-filter-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md">کامپیوتر</button>
+          <button type="button" data-filter="accounting" class="m-filter-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md">حسابداری</button>
+          <button type="button" data-filter="office" class="m-filter-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md">اداری و حقوقی</button>
+          <button type="button" data-filter="tourism" class="m-filter-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md">گردشگری</button>
+        </div>
+      </section>
+
+      <section class="px-gutter-md flex flex-col gap-gutter-md">
+        <article data-cat="computer" class="m-course-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBm4o1U4z3MIu_jjPgWBUXSMeF_AKMynqPGjZhuQkX5qbL_fOVP8LcvC0mb11s79L2nIYK8bHt24k4mxicsYOEwrIakeOum1nHNdLNi_YmBHz_FVRnQYyCbyqNwPOHPUkQbWmzrbQzuYFku_GpiGQhKyFi4tA12rDznB9Dh5Dto6coL0_ggyaPzEHM9mDaICX5mO213s2TJQIEKujGV03tNz0sVzlZO4R76wPrWVda4NLgj0Lc3c34bzw" alt="طراحی سایت و وردپرس" class="w-full h-36 object-cover">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">کامپیوتر • ۶۰ ساعت</span>
+            <h2 class="font-title text-title-lg text-light-on-surface">طراحی سایت و وردپرس</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">HTML5، CSS3، وردپرس و سئو ویژه ورود به بازار کار.</p>
+          </div>
+        </article>
+
+        <article data-cat="accounting" class="m-course-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfUDAcQ1EFO9B4cZQNG1XhS-o_zNlkwJk-ZZbJRK6ZjkdoXP-m9ucIZ7YiqYiF4Zd-xrIQg6CDUaYMom1MbZB95ss_lXHC32m8Ka3XUo80E8xhLJU4D0ToRg31NAVW9N2pM4bl37XkA0mM0bRcy5a_Rj_bJ3KJcDdEigv9nLZIfv7h6i-33RL16_g235ZGbqdcUV-_we1D0KuhDGLtED4iHzhNV4s9YthD2jl92aBtXG2pkLzZ68YtBBPxJw" alt="حسابداری بازار کار" class="w-full h-36 object-cover">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">حسابداری • ۸۰ ساعت</span>
+            <h2 class="font-title text-title-lg text-light-on-surface">حسابداری مالی + هلو و سپیدار</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">ثبت اسناد، حقوق و دستمزد و نرم‌افزارهای مالی.</p>
+          </div>
+        </article>
+
+        <article data-cat="office" class="m-course-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8B9UTQ_qyesVHF4bOWxyoR5c5oHNx-EjzrFu2IIV1NlxH3JwCwRexv0R3_shSk0_Il9abALAFMuOh2hTcywYUK1zXjud7Fef7l8dSqRwNDL43RdECzHetzAA4JunTlSQhkBhEMPEo6dXyOrWSjOYS6jYJbiaspI9ssCJR58xIcqAfOb-QKhQ7Y8sk8AU56DiMaiHiTzI4Pb7J0wPusdS8rQtGUiMquU-auP9YSPGk6RQ24m2aHOUh" alt="امور اداری و دفتری" class="w-full h-36 object-cover">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">امور اداری و حقوقی</span>
+            <h2 class="font-title text-title-lg text-light-on-surface">مدیریت اداری و دستیار حقوقی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">مکاتبات اداری، اتوماسیون، تنظیم قراردادها و امور ثبتی.</p>
+          </div>
+        </article>
+
+        <article data-cat="tourism" class="m-course-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy1923zuvlUQvdKP13TkPa9toIxytPvhRymdxpOEUMrhC9d3iGhL2Fk6pG3rizVwuUXd6M2zzbHS4dFw4bXPUDCwd_jy62GLeFPHpNqeZalCjmyJtBms-uGFUk4g8JaxSHzAilLhtZkF2jNI8UIaYRvmOZmsRc2ODcpoRT85kXtbR5tBf773w0wksgC4WowtT-6eETS9oR-_EXeuSDmEevEORam8wes7SxYoHEwvlFVzvOeGXorzIBAA" alt="گردشگری و خدمات آموزشی" class="w-full h-36 object-cover">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">گردشگری و آموزشی</span>
+            <h2 class="font-title text-title-lg text-light-on-surface">مدیریت گردشگری و خدمات آموزشی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">تورگردانی، صدور بلیط و مهارت‌های مربی‌گری و تدریس.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-lg flex flex-col gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-md bg-light-surface-container-lowest p-0.5 flex items-center justify-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUCEAzNsn3VW7oVtFwjCbp8oaqLP-64l7frCehx_XQwJvJsG0Hp9pKoQ8qZiWAZlc5LN5JjlHF4hmJlWm9xKPEe8ogpRQGK_lqEIY39FXiXFr1uFeUTU12d5VtfRK5uQxqpTp2kH1nF0Vt499SewAXlmr0Lpf2FWoo7KSjwF8MLZKfkk6YVp3FVyHWG89FE4KBNsRhBXiNS2VjtjfZ6dBJqNHnm20ibZpGVbm5MfazEyBV0vBQmBf7gxLT" alt="لوگوی مجتمع فنی راهیان" class="w-full h-full object-contain">
+        </div>
+        <span class="font-headline text-title-md" data-design-text-token="title-md">مجتمع فنی راهیان</span>
+      </div>
+      <p class="font-body text-body-md text-light-on-primary-container text-balance" data-design-text-token="body-md">تهران، خانی‌آباد نو، خیابان لطیفی، ساختمان پزشکان میلاد، پلاک ۸۳</p>
+      <span class="font-mono text-mono-md text-light-on-primary tabular-nums">021-55541606 | 021-55010788 | 09126956511</span>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isHidden = nav.hidden;
+          nav.hidden = !isHidden;
+          btn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+      var fBtns = document.querySelectorAll('.m-filter-btn');
+      var cards = document.querySelectorAll('.m-course-card');
+      fBtns.forEach(function (fb) {
+        fb.addEventListener('click', function () {
+          var cat = fb.getAttribute('data-filter');
+          fBtns.forEach(function (b) {
+            b.className = 'm-filter-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-md';
+          });
+          fb.className = 'm-filter-btn px-gutter-sm py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-md';
+          cards.forEach(function (c) {
+            c.hidden = !(cat === 'all' || c.getAttribute('data-cat') === cat);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
